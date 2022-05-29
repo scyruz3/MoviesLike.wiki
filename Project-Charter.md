@@ -15,31 +15,36 @@ The project consists of a Web Application that uses Machine Learning to suggest 
 This project aims to apply the knowledge gained throughout the course and learn about how modern web technologies work together. It is also an opportunity to implement machine learning, which allows for the creation of a more robust system.
 
 ### Project Goals and Outcomes
-* 
+* The overall outcome of this project is to provide the user with a web platform that will suggest new movies to watch based on the user's input.
+* Implement machine learning model(s)
+* Deploy the application to a cloud platform
+* Persist user data
 
 ### Project Deliverables
 * Fully functioning and deployed Web Application
 * Documentation
-** Stuff
 * GitHub Repo
 * Project Presentation
 
 ### Benefits
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ligula neque, vulputate eu tortor eget, auctor venenatis massa. Cras auctor faucibus condimentum. Ut porta commodo urna lacinia bibendum. Fusce ultricies lorem nec urna pellentesque gravida. Suspendisse potenti. Suspendisse ut nisl eros.
+The user will not only find this application useful but it will provide the team with field-applied skills in the web development world.
 
 ### Stakeholders
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ligula neque, vulputate eu tortor eget, auctor venenatis massa. Cras auctor faucibus condimentum. Ut porta commodo urna lacinia bibendum. Fusce ultricies lorem nec urna pellentesque gravida. Suspendisse potenti. Suspendisse ut nisl eros.
+* The team
+* Professor
+* Judges
+
 
 ### Constraints / Risks
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ligula neque, vulputate eu tortor eget, auctor venenatis massa. Cras auctor faucibus condimentum. Ut porta commodo urna lacinia bibendum. Fusce ultricies lorem nec urna pellentesque gravida. Suspendisse potenti. Suspendisse ut nisl eros.
+* The application must be within the scope and not try to implement any features that may not be completed in due time. 
 
 ### Assumptions
 * list format
 
 ### Project Team
-| Name of team member | Role in project |
-|---------------------|-----------------|
-|                     |                 |
+| Name of team member | Role in project   |
+|---------------------|-------------------|
+| Victor Padron       | Backend Developer |
 
 ### Communication Plan
 | Product (What) | Target  (Who) | Media (How) | When | Responsible |
