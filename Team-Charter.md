@@ -22,9 +22,6 @@ A web application, publicly hosted, to help users discover movies to watch that 
 * Additional communication via WhatsApp (Team's Chat Group)
 
 # Resources and support
-**Node JS**
-https://nodejs.org/es/docs/
-**Express**
-https://devdocs.io/express/
-**React**
-https://reactjs.org/docs/create-a-new-react-app.html
+* **Node JS** https://nodejs.org/es/docs/
+* **Express** https://devdocs.io/express/
+* **React** https://reactjs.org/docs/create-a-new-react-app.html
