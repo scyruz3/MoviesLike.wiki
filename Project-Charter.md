@@ -4,7 +4,7 @@
 | Project Name                                       | MoviesLike               |
 | Creation Date                                      | May 25, 2022             |
 | Project Charter Status (Pending/Accpeted/Rejected) | Pending                  |
-| Project Start and End Date                         | Start date: May 25, 2022 |
+| Project Start and End Date                         | Start date: May 25, 2022 End date: June 8, 2022 |
 
 ## Part II Project Details
 
