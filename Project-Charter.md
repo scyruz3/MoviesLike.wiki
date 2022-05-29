@@ -15,13 +15,14 @@ The project consists of a Web Application that uses Machine Learning to suggest 
 This project aims to apply the knowledge gained throughout the course and learn about how modern web technologies work together. It is also an opportunity to implement machine learning, which allows for the creation of a more robust system.
 
 ### Project Goals and Outcomes
-* These
-* come
-* in a
-* list format
+* 
 
 ### Project Deliverables
-* also a list format
+* Fully functioning and deployed Web Application
+* Documentation
+** Stuff
+* GitHub Repo
+* Project Presentation
 
 ### Benefits
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ligula neque, vulputate eu tortor eget, auctor venenatis massa. Cras auctor faucibus condimentum. Ut porta commodo urna lacinia bibendum. Fusce ultricies lorem nec urna pellentesque gravida. Suspendisse potenti. Suspendisse ut nisl eros.
