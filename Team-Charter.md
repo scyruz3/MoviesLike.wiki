@@ -6,3 +6,7 @@ Victor Padrón
 MoviesLike
 ### Duration
 Two weeks
+
+# Backgroung
+# Mission and Objectives
+# Budget and resources
