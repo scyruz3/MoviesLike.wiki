@@ -1,7 +1,7 @@
-**Team Name: **Cool devs
+**Team Name: ** Cool devs
 **Team Leader: ** Victor Padrón
-**Project Name: **MoviesLike
-**Duration: **Two weeks
+**Project Name: ** MoviesLike
+**Duration: ** Two weeks
 
 # Background
 # Mission and Objectives
