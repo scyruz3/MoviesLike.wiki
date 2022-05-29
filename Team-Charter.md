@@ -1,7 +1,7 @@
 * **Team Name:** Cool devs
 * **Team Leader:** Victor Padrón
 * **Project Name:** MoviesLike
-* **Duration:** Two weeks
+* **Duration:** Three weeks
 
 # Scope
 Training a Machine Learning model with existing datasets to recommend movies when given another movie.
@@ -22,3 +22,4 @@ A web application, publicly hosted, to help users discover movies to watch that 
 * Additional communication via WhatsApp (Team's Chat Group)
 
 # Resources and support
+
