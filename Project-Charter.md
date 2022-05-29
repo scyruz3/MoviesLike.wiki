@@ -55,4 +55,9 @@ The user will not only find this application useful but it will provide the team
 |                |               |             |      |             |
 
 ### Project Timeline
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ligula neque, vulputate eu tortor eget, auctor venenatis massa. Cras auctor faucibus condimentum. Ut porta commodo urna lacinia bibendum. Fusce ultricies lorem nec urna pellentesque gravida. Suspendisse potenti. Suspendisse ut nisl eros.
+| Deliverables | Target Date |
+|--------------|-------------|
+|              |             |
+|              |             |
+|              |             |
+|              |             |
