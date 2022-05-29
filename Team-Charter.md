@@ -7,9 +7,9 @@
 Training a Machine Learning model with existing datasets to recommend movies when given another movie.
 A web application, publicly hosted, to help users discover movies to watch that are similar to a specific movie they have liked.
 # Team Members
-* **Priscila Ruiz** UI/UX Designer & Developer
-* **Victor Padrón** Team Lead & Developer
-* **Gerardo Granados**  Full Stack Developer
+* **Priscila Ruiz** UI/UX Designer & Frontend Developer
+* **Victor Padrón** Team Lead & Backend Developer
+* **Gerardo Granados**  Backend Developer
 * **Joaquín Quintana** ?
 
 # Mission and Objectives
