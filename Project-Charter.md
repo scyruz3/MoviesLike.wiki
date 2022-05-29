@@ -1,5 +1,4 @@
 ## Part I Project Overview
-|                                                    |                          |
 |----------------------------------------------------|--------------------------|
 | Project Name                                       | MoviesLike               |
 | Creation Date                                      | May 25, 2022             |
