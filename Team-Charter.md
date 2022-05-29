@@ -25,3 +25,4 @@ A web application, publicly hosted, to help users discover movies to watch that 
 * [Node JS](https://nodejs.org/es/docs/)
 * [Express](https://devdocs.io/express/)
 * [React](https://reactjs.org/docs/create-a-new-react-app.html)
+* **[Tensorflow Recommenders](https://www.tensorflow.org/recommenders)**
