@@ -4,12 +4,12 @@
 | Project Name                                       | MoviesLike               |
 | Creation Date                                      | May 25, 2022             |
 | Project Charter Status (Pending/Accepted/Rejected) | Pending                  |
-| Project Start and End Date                         | Start date: May 25, 2022 End date: June 8, 2022 |
+| Project Start and End Date                         | Start date: May 25, 2022 End date: June 14, 2022 |
 
 ## Part II Project Details
 
 ### Project Description
-The project consists of a Web Application that uses Machine Learning to suggest movies that are related to a given user's query. The product will be built using the React.js framework for the frontend, Node.js and Express for the backend, and MongoDB for data persistence. 
+The project consists of a Web Application that uses Machine Learning to suggest movies that are related to a given user's query. The product will be built using the React.js framework for the frontend, Node.js and Express for the backend, and MongoDB for data persistence. The Machine Learning Model will be built using TensorFlow for JS.
 
 ### Project Purpose
 This project aims to apply the knowledge gained throughout the course and learn about how modern web technologies work together. It is also an opportunity to implement machine learning, which allows for the creation of a more robust system.
@@ -21,6 +21,8 @@ This project aims to apply the knowledge gained throughout the course and learn 
 * Persist user data
 
 ### Project Deliverables
+* Project and Team Charters
+* Trained ML Model
 * Fully functioning and deployed Web Application
 * Documentation
 * GitHub Repo
@@ -37,14 +39,16 @@ The user will not only find this application useful but it will provide the team
 
 ### Constraints / Risks
 * The application must be within the scope and not try to implement any features that may not be completed in due time. 
+* Code must be functional by June 8th to be ready for Expo Ingenierias
 
 ### Assumptions
-* list format
+* Code will be finished before documentation due to the extraordinary occurrence of the Expo.
 
 ### Project Team
 | Name of team member | Role in project   |
 |---------------------|-------------------|
 | Victor Padron       | Backend Developer |
+| Gerado Granados     | Backend Developer |
 
 ### Communication Plan
 | Product (What) | Target  (Who) | Media (How) | When | Responsible |
@@ -57,7 +61,7 @@ The user will not only find this application useful but it will provide the team
 ### Project Timeline
 | Deliverables | Target Date |
 |--------------|-------------|
-|              |             |
+| Project and Team Charters| May 29th |
 |              |             |
 |              |             |
 |              |             |
