@@ -1,8 +1,8 @@
-# Team Name
+### Team Name
 Cool devs
-# Team Leader
+### Team Leader
 Victor Padrón
-# Project Name
+### Project Name
 MoviesLike
-# Duration
+### Duration
 Two weeks
