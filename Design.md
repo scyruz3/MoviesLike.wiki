@@ -1,3 +1,3 @@
-# Sequence Diagrams
-# Use Case
-# Architecture Diagram
+## Sequence Diagrams
+## Use Case
+## Architecture Diagram
