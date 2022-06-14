@@ -50,6 +50,7 @@ The user will not only find this application useful but it will provide the team
 | Victor Padron       | Backend Developer |
 | Gerado Granados     | Backend Developer |
 | Priscila Ruiz       | Frontend Developer|
+| Alejandro Quintana  | Tester            |
 
 <!-- ### Communication Plan
 | Product (What) | Target  (Who) | Media (How) | When | Responsible |
