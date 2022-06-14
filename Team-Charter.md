@@ -10,7 +10,7 @@ A web application, publicly hosted, to help users discover movies to watch that 
 * **Priscila Ruiz** UI/UX Designer & Frontend Developer
 * **Victor Padrón** Team Lead & Backend Developer
 * **Gerardo Granados**  Backend Developer
-* **Joaquín Quintana** ?
+* **Joaquín Quintana** Tester
 
 # Mission and Objectives
 * All the developers in the team are going to work to achieve, in time, a functional web application that, given a movie (user input), the application provides a list of similar movies to the input.
