@@ -6,3 +6,4 @@
 | Documentation | June 13th |
 | GitHub Repo | June 13th |
 | Project Presentation | June 7th |
+| Final Project Presentation | June 14th |
