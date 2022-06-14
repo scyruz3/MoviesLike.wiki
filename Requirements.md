@@ -19,4 +19,9 @@ As a user I want to get trustful movies recommendations so I know I will probabl
 ### Acceptance criteria:
 * Given a movie name, the application implements Machine Learning to create a model and return reliable movies.
 
-# The user can search for movie recommendations any time, any times
+# The user can search for movie recommendations 24/7
+### Description:
+As a user I want to be able to use the service any time, any times. 
+
+### Acceptance criteria:
+* Given a movie name, without giving importance to how many times the service has been used, the hour or the day, recommended movies are displayed.
